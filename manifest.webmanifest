@@ -1,0 +1,15 @@
+{
+  "name": "Tendril",
+  "short_name": "Tendril",
+  "description": "A hungry thing in the deep roots. A hand-painted tentacle-swing platformer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07060a",
+  "theme_color": "#07060a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

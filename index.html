@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Tendril</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-180.png" />
+    <link rel="icon" href="icon-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Tendril" />
+    <meta name="theme-color" content="#07060a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #07060a; overflow: hidden; overscroll-behavior: none; }
+      body { position: fixed; inset: 0; }
+      canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+      #fs {
+        position: fixed; right: 14px; bottom: 14px; width: 44px; height: 44px;
+        border: 1px solid rgba(205, 214, 217, 0.35); border-radius: 50%;
+        background: rgba(8, 7, 11, 0.45); color: #cdd6d9; padding: 0; cursor: pointer;
+        display: grid; place-items: center; opacity: 0.7; -webkit-tap-highlight-color: transparent;
+      }
+      #fs:hover, #fs:focus-visible { opacity: 1; outline: 2px solid #ffae45; outline-offset: 2px; }
+      #fs[hidden] { display: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-jXIGdgOZ.js"></script>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <button id="fs" type="button" aria-label="Full screen" title="Full screen" hidden>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M2 7V2h5M13 2h5v5M18 13v5h-5M7 18H2v-5" />
+      </svg>
+    </button>
+  </body>
+</html>
